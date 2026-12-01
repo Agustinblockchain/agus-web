@@ -479,52 +479,58 @@ nav .links .tg{width:64px;height:36px;padding:0 4px;border-radius:999px;backgrou
 .tsx .zkl{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 @media (max-width:760px){.tsbig:not(.open){grid-row:auto;min-height:360px}.tsrow{grid-template-columns:1fr}.tsi+.tsi{padding-left:0;border-left:0}}
 .tsx.open h2{font-size:clamp(28px,3.2vw,42px);letter-spacing:-.03em}
-.msnt{padding:18px;background:linear-gradient(160deg,#3a7bd5 0%,#5ea7e8 55%,#9fd0f5 100%);justify-content:center}
-:root[data-theme=dark] .msnt{background:linear-gradient(160deg,#16305e 0%,#244c86 60%,#3d6fa8 100%)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .msnt{background:linear-gradient(160deg,#16305e 0%,#244c86 60%,#3d6fa8 100%)}}
-.msn{font:12px/1.4 Tahoma,Verdana,"Segoe UI",sans-serif;color:#111;background:#eef3fa;border:1px solid #0b3fa8;border-radius:8px 8px 4px 4px;box-shadow:0 14px 36px rgba(0,20,70,.35),inset 0 0 0 1px rgba(255,255,255,.6);overflow:hidden;display:flex;flex-direction:column}
-.msn.shake{animation:msnshake .5s linear 1}
+.msnt{padding:18px;justify-content:center;background:#6a76b4 repeating-conic-gradient(#6f7bba 0 25%,#6571b0 0 50%) 0 0/4px 4px}
+:root[data-theme=dark] .msnt{background:#2c3360 repeating-conic-gradient(#2f3766 0 25%,#29305a 0 50%) 0 0/4px 4px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .msnt{background:#2c3360 repeating-conic-gradient(#2f3766 0 25%,#29305a 0 50%) 0 0/4px 4px}}
+.m9{font:12.5px/1.35 Geneva,"Lucida Grande",Verdana,sans-serif;color:#000;background:#dddddd;border:1px solid #000;box-shadow:2px 2px 0 rgba(0,0,0,.45),0 18px 40px rgba(0,0,30,.35);display:flex;flex-direction:column;-webkit-font-smoothing:none}
+.m9.shake{animation:msnshake .5s linear 1}
 @keyframes msnshake{0%,100%{transform:translate(0,0)}10%{transform:translate(-7px,3px)}20%{transform:translate(6px,-4px)}30%{transform:translate(-6px,-3px)}40%{transform:translate(7px,4px)}50%{transform:translate(-5px,2px)}60%{transform:translate(5px,-3px)}70%{transform:translate(-4px,3px)}80%{transform:translate(3px,-2px)}90%{transform:translate(-2px,1px)}}
-.msn-tb{display:flex;align-items:center;gap:6px;height:28px;padding:0 4px 0 7px;color:#fff;font-weight:700;font-size:12.5px;text-shadow:1px 1px 0 #0a246a;background:linear-gradient(to bottom,#3d95ff 0%,#0a64e0 8%,#0058e6 40%,#0049c8 88%,#003cb0 100%)}
-.msn-ic svg{width:16px;height:16px;display:block}
-.msn-tt{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.msn-btns{display:flex;gap:2px}
-.msn-btns i{display:grid;place-items:center;width:21px;height:21px;font-style:normal;font-size:12px;line-height:1;border-radius:3px;border:1px solid #fff;background:linear-gradient(#3c8cff,#1c5fe0);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
-.msn-btns i.x{background:linear-gradient(#e8765a,#c8401f)}
-.msn-menu{display:flex;gap:14px;padding:3px 9px;background:#ece9d8;border-bottom:1px solid #c5c2b2;color:#222}
-.msn-body{display:flex;gap:10px;padding:10px;background:linear-gradient(#e3edf9,#f4f8fd 30%)}
-.msn-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
-.msn-to{padding:5px 8px;background:#fff;border:1px solid #9db9e1;border-radius:3px}
-.msn-st{color:#3c7a1e}
-.msn-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#55c13a;margin:0 4px 0 6px;box-shadow:0 0 0 1px #2d8a19}
-.msn-log{height:112px;overflow:auto;padding:8px 9px;background:#fff;border:1px solid #9db9e1;border-radius:3px}
-.msn-log p{margin:0 0 6px}
-.msn-log .sys{display:flex;gap:6px;color:#666}
-.msn-log .sys svg{width:14px;height:14px;flex:none;margin-top:1px}
-.msn-log .who{color:#555}.msn-log .who b{color:#1d4fa8;font-weight:400}
-.msn-log .txt{padding-left:12px;color:#000;white-space:pre-wrap;word-break:break-word}
-.msn-log .ok{color:#2d7a17}.msn-log .err{color:#b3261e}
-.msn-form{display:flex;flex-direction:column;gap:6px;margin:0}
-.msn-ids{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.msn-ids label{display:flex;flex-direction:column;gap:2px;color:#333}
-.msn input,.msn textarea{font:12px Tahoma,Verdana,sans-serif;color:#000;background:#fff;border:1px solid #7f9db9;border-radius:2px;padding:4px 5px;outline:none}
-.msn input:focus,.msn textarea:focus{border-color:#316ac5;box-shadow:0 0 0 1px #b9d0f3}
+.m9-tb{display:flex;align-items:center;gap:6px;height:22px;padding:0 5px;background:#dcdcdc;border-bottom:1px solid #000;box-shadow:inset 1px 1px 0 #fff}
+.m9-stripes{flex:1;height:11px;background:repeating-linear-gradient(to bottom,#fff 0 1px,#8c8c8c 1px 2px);border-top:1px solid #8c8c8c;opacity:.9}
+.m9-tt{font:700 13px/1 "Charcoal","Chicago",Geneva,Verdana,sans-serif;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%}
+.m9-box{width:11px;height:11px;flex:none;border:1px solid #000;background:linear-gradient(135deg,#9a9a9a,#fff);box-shadow:inset 1px 1px 0 #fff}
+.m9-form{display:flex;flex-direction:column;margin:0;padding:6px 8px 0;gap:6px}
+.m9-tool{display:flex;align-items:center;gap:8px;padding:2px 0 6px;border-bottom:1px solid #9c9c9c;box-shadow:0 1px 0 #fff}
+.m9-nav{display:flex;gap:0}
+.m9-nav i,.m9-ib{display:grid;place-items:center;min-width:30px;height:30px;font-style:normal;font-size:13px;border:1px solid #000;border-radius:3px;background:linear-gradient(#fafafa,#c9c9c9);box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #9a9a9a}
+.m9-nav i+i{margin-left:-1px}
+.m9-ib{padding:0 4px;cursor:pointer}.m9-ib svg{width:26px;height:22px;display:block}
+.m9-ib:active,.m9-btn:active{background:linear-gradient(#9b9b9b,#c9c9c9);box-shadow:inset 1px 1px 0 #6d6d6d}
+.m9-ib.nudge{margin-left:auto}.m9-ib.nudge svg{width:18px;height:18px}
+.m9-box-lbl{font-size:13px}
+.m9-subj{display:flex;align-items:center;gap:6px}
+.m9-subj label{flex:none}
+.m9 input,.m9 textarea{font:12.5px Geneva,"Lucida Grande",Verdana,sans-serif;color:#000;background:#fff;border:1px solid #000;border-radius:0;box-shadow:inset 1px 1px 0 #8d8d8d;padding:3px 5px;outline:none;min-width:0}
+.m9 input::placeholder,.m9 textarea::placeholder{color:#8a8a8a}
+.m9 input:focus,.m9 textarea:focus{box-shadow:inset 1px 1px 0 #8d8d8d,0 0 0 2px #a7b4f0}
+.m9-subj input{flex:1}
+.m9-from,.m9-encl{display:flex;align-items:center;gap:8px;font-size:13px}
+.m9-from .tri,.m9-encl .tri{width:12px;height:12px}
+.m9-pi svg,.m9-clip svg{width:17px;height:17px;display:block}
+.m9-plus{display:grid;place-items:center;width:16px;height:16px;border:1px solid #000;background:#fff;font:700 13px/1 Geneva,sans-serif}
+.m9-hdr{background:#fff;border:1px solid #000;box-shadow:inset 1px 1px 0 #8d8d8d;padding:6px 10px;display:flex;flex-direction:column;gap:4px;font-family:Monaco,"Courier New",monospace;font-size:12.5px}
+.m9-row{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:8px}
+.m9-row b{font-weight:400}
+.m9-hdr input{border:1px dotted #9a9a9a;box-shadow:none;padding:1px 4px;font-family:Monaco,"Courier New",monospace}
 .msn-hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
-.msn-tools{display:flex;gap:2px;padding:2px 3px;background:linear-gradient(#f7f9fd,#e3ebf7);border:1px solid #b8cbe6;border-radius:3px}
-.msn-tool{display:flex;align-items:center;gap:4px;height:24px;padding:0 5px;border:1px solid transparent;border-radius:3px;background:none;font:12px Tahoma,sans-serif;color:#111;cursor:pointer}
-.msn-tool:hover{border-color:#9db9e1;background:#fff}
-.msn-tool svg{width:17px;height:17px}
-.msn-in{display:flex;gap:6px}
-.msn-in textarea{flex:1;resize:none;min-height:54px}
-.msn-send{align-self:stretch;width:68px;font:12px Tahoma,sans-serif;color:#000;border:1px solid #003c74;border-radius:3px;background:linear-gradient(#fff,#ece9d8 85%,#d6d0c0);cursor:pointer;box-shadow:inset 0 0 0 1px #fff}
-.msn-send:hover{box-shadow:inset 0 0 0 2px #f8b330}
-.msn-send:disabled{color:#999;cursor:default}
-.msn-side{width:104px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
-.msn-pic{width:96px;height:96px;padding:3px;background:#fff;border:1px solid #9db9e1;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
-.msn-pic img{width:100%;height:100%;object-fit:cover;border-radius:3px;display:block}
-.msn-pic.me{display:grid;place-items:center;background:linear-gradient(#f3f8ff,#dbe8fa)}.msn-pic.me svg{width:58px;height:58px}
-.msn-sb{padding:3px 9px;font-size:11px;color:#444;background:#ece9d8;border-top:1px solid #c5c2b2}
-@media (max-width:760px){.msn-side{display:none}.msn-ids{grid-template-columns:1fr}}
+.m9-table{border:1px solid #000;background:#fff;font-size:12.5px}
+.m9-th,.m9-td{display:grid;grid-template-columns:42% 1fr}
+.m9-th{background:linear-gradient(#f4f4f4,#d4d4d4);border-bottom:1px solid #000}
+.m9-th span{padding:2px 8px;text-align:center}.m9-th span+span{border-left:1px solid #000;text-align:right}
+.m9-td span{padding:4px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.m9-td span+span{border-left:1px solid #9a9a9a}
+.m9-doc{display:flex;align-items:center;gap:6px}.m9-doc svg{width:13px;height:16px;flex:none}
+.m9-doc img{width:18px;height:18px;object-fit:cover;border:1px solid #555;display:none}
+.m9-body{min-height:92px;resize:vertical;line-height:1.45}
+.m9-log:empty{display:none}
+.m9-log{max-height:84px;overflow:auto;background:#fff;border:1px solid #000;padding:5px 8px;font-family:Monaco,"Courier New",monospace;font-size:12px}
+.m9-log p{margin:0 0 3px}.m9-log .who{color:#555}.m9-log .who b{font-weight:700;color:#000}
+.m9-log .txt{padding-left:12px;white-space:pre-wrap;word-break:break-word}
+.m9-log .ok{color:#0a6b0a}.m9-log .err{color:#a40000}.m9-log .sys{color:#555}
+.m9-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 -8px;padding:7px 10px;border-top:1px solid #9c9c9c;box-shadow:inset 0 1px 0 #fff;background:#d6d6d6}
+.m9-sb{font-size:12px;color:#333}
+.m9-btn{font:13px Geneva,"Lucida Grande",Verdana,sans-serif;color:#000;min-width:78px;height:24px;border:1px solid #000;border-radius:5px;background:linear-gradient(#fdfdfd,#cfcfcf);box-shadow:0 0 0 2px #dcdcdc,0 0 0 3px #000,inset 1px 1px 0 #fff;cursor:pointer;margin-right:3px}
+.m9-btn:disabled,.m9-ib:disabled{color:#888;opacity:.7;cursor:default}
+@media (max-width:760px){.m9-row{grid-template-columns:64px 1fr}.m9-td span+span{display:none}.m9-th span+span{display:none}.m9-th,.m9-td{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -642,25 +648,30 @@ nav .links .tg{width:64px;height:36px;padding:0 4px;border-radius:999px;backgrou
     </div>
   </article>
 <section class="t msnt w2" id="msn" aria-label="Send me a message">
-<div class="msn" id="msnw">
-  <div class="msn-tb"><span class="msn-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="5.6" r="3.6" fill="#45b649" stroke="#1f7a24" stroke-width=".8"/><path d="M3.2 18c0-4.6 3-7.6 6.8-7.6s6.8 3 6.8 7.6z" fill="#45b649" stroke="#1f7a24" stroke-width=".8"/></svg></span><span class="msn-tt">Agus - Conversation</span><span class="msn-btns" aria-hidden="true"><i>&#8211;</i><i>&#9633;</i><i class="x">&#215;</i></span></div>
-  <div class="msn-menu" aria-hidden="true"><span>File</span><span>Edit</span><span>Actions</span><span>Tools</span><span>Help</span></div>
-  <div class="msn-body">
-    <div class="msn-main">
-      <div class="msn-to"><b>To:</b> Agus <span class="msn-st"><span class="msn-dot"></span>(Online)</span></div>
-      <div class="msn-log" id="msnlog" aria-live="polite">
-        <p class="sys"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="5.6" r="3.6" fill="#45b649" stroke="#1f7a24" stroke-width=".8"/><path d="M3.2 18c0-4.6 3-7.6 6.8-7.6s6.8 3 6.8 7.6z" fill="#45b649" stroke="#1f7a24" stroke-width=".8"/></svg><span>Agus has signed in. Write your message below, it goes straight to his inbox.</span></p>
-      </div>
-      <form class="msn-form" id="msnf" novalidate>
-        <div class="msn-ids"><label><span>Your name</span><input name="name" autocomplete="name" required maxlength="80"></label><label><span>Your email</span><input name="email" type="email" autocomplete="email" required maxlength="120"></label></div>
-        <input type="text" name="_honey" class="msn-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="msn-tools"><button type="button" class="msn-tool" data-emo=":)" aria-label="Insert smile"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="#ffd84a" stroke="#c99400"/><circle cx="7.2" cy="8" r="1.1" fill="#4a3200"/><circle cx="12.8" cy="8" r="1.1" fill="#4a3200"/><path d="M6 11.6q4 4 8 0" fill="none" stroke="#4a3200" stroke-width="1.2" stroke-linecap="round"/></svg></button><button type="button" class="msn-tool" data-emo=";)" aria-label="Insert wink"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="#ffd84a" stroke="#c99400"/><path d="M5.8 8h2.8" stroke="#4a3200" stroke-width="1.2" stroke-linecap="round"/><circle cx="12.8" cy="8" r="1.1" fill="#4a3200"/><path d="M6 11.6q4 4 8 0" fill="none" stroke="#4a3200" stroke-width="1.2" stroke-linecap="round"/></svg></button><button type="button" class="msn-tool" id="msnnudge" aria-label="Send a nudge"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c-3 0-5 2.3-5 5.3v3.4L3.4 14h13.2L15 11.2V7.8c0-3-2-5.3-5-5.3z" fill="#f4c23d" stroke="#a87a00"/><path d="M1.8 6.5 3.6 7.6M1.6 10.4l2-.2M18.2 6.5l-1.8 1.1M18.4 10.4l-2-.2" stroke="#2f6fdd" stroke-width="1.2" stroke-linecap="round"/><circle cx="10" cy="16.2" r="1.6" fill="#a87a00"/></svg><span>Nudge</span></button></div>
-        <div class="msn-in"><textarea name="message" rows="3" required maxlength="3000" placeholder="Type your message here..." aria-label="Message"></textarea><button type="submit" class="msn-send">Send</button></div>
-      </form>
-    </div>
-    <aside class="msn-side" aria-hidden="true"><div class="msn-pic"><img id="msnpic" alt=""></div><div class="msn-pic me"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="5.6" r="3.6" fill="#4b8be0" stroke="#1d4fa8" stroke-width=".8"/><path d="M3.2 18c0-4.6 3-7.6 6.8-7.6s6.8 3 6.8 7.6z" fill="#4b8be0" stroke="#1d4fa8" stroke-width=".8"/></svg></div></aside>
+<div class="m9" id="msnw">
+  <div class="m9-tb"><span class="m9-box" aria-hidden="true"></span><span class="m9-stripes" aria-hidden="true"></span><span class="m9-tt">New Message: Hello Agus</span><span class="m9-stripes" aria-hidden="true"></span><span class="m9-box zoom" aria-hidden="true"></span></div>
+  <form class="m9-form" id="msnf" novalidate>
+  <div class="m9-tool">
+    <span class="m9-nav" aria-hidden="true"><i>&#9664;</i><i>&#9654;</i></span>
+    <button type="submit" class="m9-ib msn-send" title="Send"><svg viewBox="0 0 28 22" aria-hidden="true"><rect x="2" y="5" width="19" height="13" fill="#fff" stroke="#111"/><path d="M2 5l9.5 7L21 5" fill="none" stroke="#111"/><path d="M17 3h7l-2.4-2.4M24 3l-2.4 2.4" fill="none" stroke="#2f62d6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <span class="m9-box-lbl">Out Box</span>
+    <button type="button" class="m9-ib nudge" id="msnnudge" title="Nudge"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5c-3 0-5 2.3-5 5.3v3.4L3.4 14h13.2L15 11.2V7.8c0-3-2-5.3-5-5.3z" fill="#f4c23d" stroke="#6b4a00"/><circle cx="10" cy="16.2" r="1.6" fill="#6b4a00"/></svg></button>
   </div>
-  <div class="msn-sb" id="msnsb">Agus is online.</div>
+  <div class="m9-subj"><label for="m9s">Subject:</label><input id="m9s" name="subject" maxlength="120" placeholder="Let's work together"></div>
+  <div class="m9-from"><svg class="tri" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3h10L6 9z" fill="#7d7df0" stroke="#3a3aa8" stroke-width=".8"/></svg><span class="m9-pi"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="4.6" r="3" fill="#e9b97c" stroke="#5a3d1c" stroke-width=".8"/><path d="M2.6 15c0-3.6 2.4-6 5.4-6s5.4 2.4 5.4 6z" fill="#3f6fd1" stroke="#1d3577" stroke-width=".8"/></svg></span><span class="m9-plus" aria-hidden="true">+</span><span>To: <b>Agus</b></span></div>
+  <div class="m9-hdr">
+    <div class="m9-row"><span>Date:</span><b id="m9date"></b></div>
+    <div class="m9-row"><label for="m9n">From:</label><input id="m9n" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
+    <div class="m9-row"><label for="m9e">Reply to:</label><input id="m9e" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@email.com"></div>
+    <div class="m9-row"><span>To:</span><b>Agus</b></div>
+  </div>
+  <input type="text" name="_honey" class="msn-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="m9-encl"><svg class="tri" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3h10L6 9z" fill="#7d7df0" stroke="#3a3aa8" stroke-width=".8"/></svg><span class="m9-clip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 4.2 5.2 9.5a1.6 1.6 0 0 0 2.3 2.3l5.6-5.6a2.8 2.8 0 0 0-4-4L3.4 7.9a4 4 0 0 0 5.7 5.7l4.3-4.3" fill="none" stroke="#333" stroke-width="1.1" stroke-linecap="round"/></svg></span><span>Enclosed: agus.jpg</span></div>
+  <div class="m9-table" aria-hidden="true"><div class="m9-th"><span>Enclosure</span><span>File Path</span></div><div class="m9-td"><span class="m9-doc"><svg viewBox="0 0 14 18" aria-hidden="true"><path d="M1 1h8l4 4v12H1z" fill="#fff" stroke="#111"/><path d="M9 1v4h4" fill="none" stroke="#111"/></svg><img id="msnpic" alt="">agus.jpg</span><span>Macintosh HD:Users:Agus:Desktop</span></div></div>
+  <textarea name="message" class="m9-body" required maxlength="3000" placeholder="Type your message here..." aria-label="Message"></textarea>
+  <div class="m9-log" id="msnlog" aria-live="polite"></div>
+  <div class="m9-foot"><span class="m9-sb" id="msnsb">Ready to send.</span><button type="submit" class="m9-btn">Send</button></div>
+  </form>
 </div>
 </section>
   <article class="t hack w4 ph" id="hackathons" tabindex="0" role="button" aria-expanded="false">
@@ -968,20 +979,21 @@ const shake=()=>{w.classList.remove('shake');void w.offsetWidth;w.classList.add(
 const ta=f.message;
 f.querySelectorAll('[data-emo]').forEach(b=>b.addEventListener('click',()=>{const e=b.dataset.emo,p=ta.selectionStart??ta.value.length;ta.value=ta.value.slice(0,p)+e+' '+ta.value.slice(p);ta.focus()}));
 document.getElementById('msnnudge').addEventListener('click',()=>{shake();add('sys','<span>You have just sent a nudge.</span>')});
-ta.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();f.requestSubmit()}});
+
 f.addEventListener('submit',async e=>{e.preventDefault();if(f._honey.value)return;
 const name=f.name.value.trim(),email=f.email.value.trim(),msg=ta.value.trim();
 if(!name||!email||!msg||!f.email.checkValidity()){add('err','Please fill in your name, a valid email and a message.');return}
-const btn=f.querySelector('.msn-send');btn.disabled=true;sb.textContent='Sending...';
+const btn={set disabled(v){f.querySelectorAll('[type=submit]').forEach(b=>b.disabled=v)}};btn.disabled=true;sb.textContent='Sending...';
 add('who','<b>'+esc(name)+'</b> says:');add('txt',esc(msg));
-const payload={name,email,message:msg,_replyto:email,_subject:'New message from your website: '+name,_template:'table',_captcha:'false'};
-let done=false;const sent=()=>{if(done)return;done=true;add('ok','<b>SENT!</b> Agus will get back to you by email.');ta.value='';sb.textContent='SENT! '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});btn.disabled=false};
-const fail=()=>{if(done)return;done=true;add('err','The message could not be delivered. Please try again in a moment.');sb.textContent='Agus is online.';btn.disabled=false};
+const payload={name,email,message:msg,_replyto:email,_subject:(f.subject&&f.subject.value.trim()?f.subject.value.trim()+' (from '+name+')':'New message from your website: '+name),subject:(f.subject?f.subject.value.trim():''),_template:'table',_captcha:'false'};
+let done=false;const sent=()=>{if(done)return;done=true;add('ok','<b>SENT!</b> Moved to Out Box. Agus will reply by email.');ta.value='';sb.textContent='SENT! '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});btn.disabled=false};
+const fail=()=>{if(done)return;done=true;add('err','The message could not be delivered. Please try again in a moment.');sb.textContent='Ready to send.';btn.disabled=false};
 const tm=setTimeout(sent,2500);
 try{const r=await fetch('https://formsubmit.co/ajax/5eacf5e2198ba8c0073419a7f6cc9a51',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});
 const d=await r.json().catch(()=>({}));clearTimeout(tm);
 if(r.ok&&!(d.success===false||d.success==='false'))sent();else fail()}
 catch(err){clearTimeout(tm);fail()}
 });})();</script>
+<script>(()=>{const d=document.getElementById('m9date');if(!d)return;const n=new Date();d.textContent=(n.getMonth()+1)+'/'+n.getDate()+'/'+String(n.getFullYear()).slice(2)+' '+n.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})})();</script>
 </body>
 </html>
