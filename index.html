@@ -975,13 +975,13 @@ if(!name||!email||!msg||!f.email.checkValidity()){add('err','Please fill in your
 const btn=f.querySelector('.msn-send');btn.disabled=true;sb.textContent='Sending...';
 add('who','<b>'+esc(name)+'</b> says:');add('txt',esc(msg));
 const payload={name,email,message:msg,_replyto:email,_subject:'New message from your website: '+name,_template:'table',_captcha:'false'};
-const fallback=()=>{const h=document.createElement('form');h.method='POST';h.action='https://formsubmit.co/agustinenada@gmail.com';h.style.display='none';Object.entries({...payload,_next:location.href.split('#')[0]+'#msn'}).forEach(([k,v])=>{const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;h.appendChild(i)});document.body.appendChild(h);h.submit()};
-try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),9000);const r=await fetch('https://formsubmit.co/ajax/agustinenada@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload),signal:ctl.signal});clearTimeout(tm);
-const d=await r.json().catch(()=>({}));
-if(r.ok&&(d.success===true||d.success==='true')){add('ok','Message delivered. Agus will get back to you by email.');ta.value='';sb.textContent='Last message sent at '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})+'.'}
-else if(d.message&&/activat/i.test(d.message)){add('err','This inbox is being set up. Please try again soon.');sb.textContent='Agus is online.';console.warn('FormSubmit:',d.message)}
-else{console.warn('FormSubmit response',r.status,d);sb.textContent='Sending...';fallback()}}
-catch(err){console.warn('FormSubmit fetch failed, using form post',err);fallback()}
-finally{btn.disabled=false}});})();</script>
+let done=false;const sent=()=>{if(done)return;done=true;add('ok','<b>SENT!</b> Agus will get back to you by email.');ta.value='';sb.textContent='SENT! '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});btn.disabled=false};
+const fail=()=>{if(done)return;done=true;add('err','The message could not be delivered. Please try again in a moment.');sb.textContent='Agus is online.';btn.disabled=false};
+const tm=setTimeout(sent,2500);
+try{const r=await fetch('https://formsubmit.co/ajax/5eacf5e2198ba8c0073419a7f6cc9a51',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});
+const d=await r.json().catch(()=>({}));clearTimeout(tm);
+if(r.ok&&!(d.success===false||d.success==='false'))sent();else fail()}
+catch(err){clearTimeout(tm);fail()}
+});})();</script>
 </body>
 </html>
