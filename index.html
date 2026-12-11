@@ -571,6 +571,15 @@ nav{justify-content:flex-start}nav .links{margin-left:auto}
 .rdt span.mute{font-size:13px}
 .rdt p{font-size:14px;margin-top:4px}
 @media(max-width:760px){.rdw{grid-template-columns:minmax(0,1fr)}}
+.rdc{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin-top:4px}
+.rds{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rds li{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:14px;padding:12px}
+.rds .rdt b{font-size:16px}
+.bk.sm{width:52px;height:76px;padding:7px 5px 7px 9px}
+.bk.sm span{font-size:7.5px}.bk.sm i{font-size:6.5px}
+.bk.b2{background:linear-gradient(90deg,rgba(0,0,0,.3) 0 4px,transparent 4px),linear-gradient(160deg,#4a4f5c,#1f2229)}
+.bk.b3{background:linear-gradient(90deg,rgba(0,0,0,.25) 0 4px,transparent 4px),linear-gradient(160deg,#d9534a,#9b2620)}
+@media(max-width:760px){.rds{grid-template-columns:minmax(0,1fr)}}
 
 /* phone layout */
 @media(max-width:760px){
@@ -893,6 +902,13 @@ nav{justify-content:flex-start}nav .links{margin-left:auto}
           <p>Etsuko, a Japanese woman living in England, looks back on her past in post-war Nagasaki.</p>
         </div>
       </div>
+    </div>
+    <div class="rdc">
+      <span class="lbl">Latest short stories with the book club</span>
+      <ul class="rds">
+        <li><span class="bk sm b2" aria-hidden="true"><span>Why Don't You Dance?</span><i>Carver</i></span><span class="rdt"><b>Why Don't You Dance?</b><span class="mute">Raymond Carver · 1981</span></span></li>
+        <li><span class="bk sm b3" aria-hidden="true"><span>The Red Convertible</span><i>Erdrich</i></span><span class="rdt"><b>The Red Convertible</b><span class="mute">Louise Erdrich · 1981</span></span></li>
+      </ul>
     </div>
   </article>
   <article class="t use w4" id="use">
