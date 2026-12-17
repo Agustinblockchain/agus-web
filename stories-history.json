@@ -1,0 +1,22 @@
+{
+  "rules": "Every ~10 days pick 4 new classic short stories, one from each tradition: USA, UK, Ireland, Nordic (read in English). Never repeat an author or story listed below.",
+  "history": [
+    {
+      "date": "before 2026-12-18",
+      "source": "book club",
+      "stories": [
+        "Why Don't You Dance? - Raymond Carver",
+        "The Red Convertible - Louise Erdrich"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "stories": [
+        "Araby - James Joyce (Ireland)",
+        "The Lottery - Shirley Jackson (USA)",
+        "The Rocking-Horse Winner - D. H. Lawrence (UK)",
+        "Babette's Feast - Karen Blixen (Denmark)"
+      ]
+    }
+  ]
+}
